@@ -36,9 +36,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     $error = "Permohonan tidak dapat disimpan.";
                 } else {
                     $submitted = true;
-                    $name = "";
-                    $email = "";
-                    $message = "";
                 }
 
                 $stmt->close();
